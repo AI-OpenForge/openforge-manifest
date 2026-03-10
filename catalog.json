@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "organization": "OpenForge Labs",
+  "last_updated": "2026-03-10",
+  "apps": [],
+  "examples": {
+    "apps": [
+      {
+        "id": "com.openforge.lumos",
+        "name": "Lumos",
+        "tagline": "Wake-on-LAN command center",
+        "description": "Wake and shut down devices on your network with a clean, consistent UI.",
+        "version": "0.1.0",
+        "status": "active",
+        "category": "desktop",
+        "platforms": ["windows"],
+        "languages": ["powershell"],
+        "runtime": ["powershell-7"],
+        "artifact_type": "script",
+        "entrypoints": ["scripts/lumos.ps1"],
+        "download_url": "https://github.com/OPENFORGE-ORG/app-lumos/releases/latest/download/lumos.zip",
+        "sha256": "",
+        "release_date": "2026-03-10",
+        "min_appstore_version": "0.1.0",
+        "source_url": "https://github.com/OPENFORGE-ORG/app-lumos",
+        "icon_url": "https://raw.githubusercontent.com/OPENFORGE-ORG/openforge-manifest/main/icons/com.openforge.lumos.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/OPENFORGE-ORG/openforge-manifest/main/screenshots/com.openforge.lumos-1.png"
+        ],
+        "ai_contribution": "Architecture review and UI scaffolding",
+        "human_contribution": "Protocol design, security, and device discovery",
+        "post_mortem_url": "",
+        "requires_hardware": false,
+        "hardware_notes": "",
+        "agent_supported": true,
+        "actions": ["View Source", "Run Script"]
+      },
+      {
+        "id": "com.openforge.failed_project",
+        "name": "Failed Project",
+        "tagline": "An experiment that did not ship",
+        "description": "Prototype that was paused after performance and compatibility issues.",
+        "version": "0.0.0",
+        "status": "graveyard",
+        "category": "script",
+        "platforms": ["windows"],
+        "languages": ["python"],
+        "runtime": ["python-3.12"],
+        "artifact_type": "script",
+        "entrypoints": ["main.py"],
+        "download_url": "https://github.com/OPENFORGE-ORG/failed-project/releases/latest/download/failed-project.zip",
+        "sha256": "",
+        "release_date": "2026-03-10",
+        "min_appstore_version": "0.1.0",
+        "source_url": "https://github.com/OPENFORGE-ORG/failed-project",
+        "icon_url": "https://raw.githubusercontent.com/OPENFORGE-ORG/openforge-manifest/main/icons/com.openforge.failed_project.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/OPENFORGE-ORG/openforge-manifest/main/screenshots/com.openforge.failed_project-1.png"
+        ],
+        "ai_contribution": "Initial architecture and prototype scaffolding",
+        "human_contribution": "Performance testing and failure analysis",
+        "post_mortem_url": "https://github.com/OPENFORGE-ORG/openforge-appstore/blob/main/the_graveyard/failed_project/post_mortem.md",
+        "requires_hardware": false,
+        "hardware_notes": "",
+        "agent_supported": false,
+        "actions": ["View Source"]
+      }
+    ],
+    "graveyard_notes": "Use status: \"graveyard\" and provide post_mortem_url for failed or paused experiments."
+  }
+}
